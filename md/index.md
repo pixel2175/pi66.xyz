@@ -1,0 +1,45 @@
+{% set page_title = home.page_title %}
+{% include "head.md" %}
+
+::: section {.hero}
+
+
+# {{ home.title }}
+
+{{ home.lead }}
+{.lead}
+
+{% for button in home.buttons %}[{{ button.title }}]({{ button.url }}){class="{{ button.class }}"} {% endfor %}
+{.links}
+
+![{{ home.image.alt }}]({{ home.image.src }}){width="{{ home.image.width }}" height="{{ home.image.height }}"}
+{.panel .hero-img}
+
+:::
+
+## {{ home.projects_title }}
+
+{% for project in home.projects -%}
+- [**{{ project.name }}** {{ project.desc }}]({{ project.url }})
+{% endfor %}
+{.cards}
+
+## {{ home.skills_title }}
+
+{% for skill in home.skills -%}
+- {{ skill }}
+{% endfor %}
+{.tags}
+
+## {{ home.contacts_title }}
+
+::: div tight {.contact .panel}
+
+{% for contact in home.contacts -%}
+- **{{ contact.name }}** {% if contact.url %}[{{ contact.handle }}]({{ contact.url }}){% else %}{{ contact.handle }}{% endif %}
+{% endfor %}
+![]({{ home.contacts_image.src }}){width="{{ home.contacts_image.width }}" height="{{ home.contacts_image.height }}" loading="lazy"}
+
+:::
+
+{% include "foot.md" %}

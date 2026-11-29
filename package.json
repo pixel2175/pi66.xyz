@@ -1,0 +1,17 @@
+{
+  "name": "pi66-site",
+  "private": true,
+  "scripts": {
+    "fonts": "python3 scripts/fonts.py",
+    "build": "merodi build",
+    "release": "npm run fonts && merodi build --release",
+    "dev": "merodi watch & serve-reload draft"
+  },
+  "dependencies": {
+    "@fontsource/dela-gothic-one": "5.1.0",
+    "@fontsource/zen-maru-gothic": "5.1.0"
+  },
+  "devDependencies": {
+    "serve-reload": "^1.0.0"
+  }
+}

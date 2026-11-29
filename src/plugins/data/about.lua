@@ -1,11 +1,36 @@
--- About page sections, in display order.
 return {
-	{ title = "Introduction", text = "I'm Pixel, based in Blida, Algeria, studying electrical engineering. I've been programming for about 2 years now. Most of what I know didn't come from courses but from messing around, breaking things, and reading source code until I understood how they worked." },
-	{ title = "Skills & Languages", text = "Most of my work now is in C, especially for low-level and systems work involving <a href='https://en.wikipedia.org/wiki/X_Window_System'>X11</a> and <a href='https://wayland.freedesktop.org/'>Wayland</a>. I also use Rust and Python regularly. I'm B2 in English and currently learning Japanese through the <a href='https://genki3.japantimes.co.jp/en/'>Genki</a> textbooks." },
-	{ title = "My Work", text = "All my projects and configs are public on <a href='https://github.com/pixel2175'>GitHub</a>, <a href='https://codeberg.org/pi66'>Codeberg</a>, and my <a href='https://git.pi66.xyz'>Git server</a>. Some of it: <a href='https://github.com/Pixel2175/walrs'>walrs</a>, a Rust tool that pulls color schemes from wallpapers to theme your system, similar to <a href='https://github.com/dylanaraps/pywal'>Pywal</a>; <a href='https://codeberg.org/pi66/sta'>sta</a>, a minimal status monitoring app in C, similar to <a href='https://tools.suckless.org/slstatus/'>slstatus</a>; <a href='https://codeberg.org/pi66/dwl-patches'>dwl-patches</a>, my collection of patches for <a href='https://codeberg.org/dwl/dwl'>dwl</a>; <a href='https://codeberg.org/pi66/dots'>dots</a>, my dotfiles; and <a href='https://codeberg.org/pi66/merodi'>merodi</a>, a markdown-based static site generator." },
-	{ title = "My Setup", text = "I run <a href='https://voidlinux.org'>Void Linux</a>. I use <a href='https://codeberg.org/dwl/dwl'>dwl</a> and <a href='https://github.com/YaLTeR/niri'>niri</a> as my window managers, <a href='https://codeberg.org/adnano/wmenu'>wmenu</a> as a launcher, <a href='https://codeberg.org/dnkl/foot/'>foot</a> as my terminal, and <a href='https://neovim.io/'>Neovim</a> as my editor. I browse with <a href='https://librewolf.net'>LibreWolf</a>." },
-	{ title = "Server", text = "My site is hosted locally, with the domain <a href='https://pi66.xyz'>pi66.xyz</a> bought through <a href='https://porkbun.com'>Porkbun</a>. I generate it with <a href='https://codeberg.org/pi66/merodi'>merodi</a> and serve it with <a href='https://nginx.org'>nginx</a>. It's static only, no database, no heavy stuff, since the server isn't that good." },
-	{ title = "Git Server", text = "I host my own Git server for my projects and repositories at <a href='https://git.pi66.xyz'>git.pi66.xyz</a>." },
-	{ title = "Philosophy", text = "<a href='https://en.wikipedia.org/wiki/KISS_principle'>KISS</a> and the <a href='https://en.wikipedia.org/wiki/Unix_philosophy'>Unix philosophy</a>: small tools that do one thing well and don't get in your way. I'd rather have something simple and understandable than something feature-heavy and bloated." },
-	{ title = "Learning", text = "I learn by building real things and reading other people's source code rather than studying theory first. If I want to understand how something works, I'd rather break it open and rebuild it than read about it." },
+	page_title = "About - Pi66",
+	title = "About",
+	image = { src = "static/img/glasses.webp", alt = "Character pushing up glasses", width = "725", height = "1024" },
+	intro = "I'm Pixel, based in Blida, Algeria, studying electrical engineering. I've been programming for about 2 years. Most of what I know came from messing around, breaking things and reading source code until I understood it.",
+
+	languages = "Most of my work is in C, especially low-level and systems work with X11 and Wayland. I also use Rust and Python regularly. I'm B2 in English and learning Japanese through the Genki textbooks.",
+
+	setup = "Void Linux. dwl and niri as window managers, wmenu as launcher, foot as terminal, Neovim as editor, LibreWolf as browser.",
+
+	server = "Self-hosted on my local server, with pi66.xyz registered through Porkbun. Generated using Merodi and served by nginx. Static-only setup with no database or backend, keeping resource usage and maintenance minimal. HTTPS configured with Let's Encrypt.",
+
+	philosophy = {
+		"KISS and the Unix philosophy: small tools that do one thing well and stay out of your way. I'd rather have something simple and understandable than something bloated.",
+		"I learn by building real things and reading other people's source code, not by studying theory first.",
+	},
+
+	work = {
+		{ name = "walrs", desc = "a Rust tool that pulls color schemes from wallpapers, like Pywal" },
+		{ name = "sta", desc = "a minimal status monitoring app in C, like slstatus" },
+		{ name = "dwl-patches", desc = "my collection of patches for dwl" },
+		{ name = "dots", desc = "my dotfiles" },
+		{ name = "merodi", desc = "a markdown-based static site generator" },
+	},
+
+	languages_title = "Languages",
+
+	work_title = "Work",
+	work_intro = "Projects and configs are public on [GitHub](https://github.com/pixel2175), [Codeberg](https://codeberg.org/pi66) and my [Git server](https://git.pi66.xyz).",
+
+	setup_title = "Setup",
+	server_title = "Server",
+	philosophy_title = "Philosophy",
+
+	end_image = { src = "static/img/smirk.webp", alt = "Close-up of a smirking character", width = "736", height = "736" },
 }
