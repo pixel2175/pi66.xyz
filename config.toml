@@ -8,4 +8,4 @@
   templates = "src/templates"
   plugins = "src/plugins"
   draft_dest = "draft"
-  release_dest = "pubic"
+  release_dest = "public"
