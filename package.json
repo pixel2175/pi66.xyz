@@ -3,9 +3,9 @@
   "private": true,
   "scripts": {
     "fonts": "python3 scripts/fonts.py",
-    "build": "merodi build",
+    "build": "merodi build && cd draft/html && ln -sf ../static static && cd ../..",
     "release": "npm run fonts && merodi build --release",
-    "dev": "merodi watch & serve-reload draft"
+    "dev": "merodi watch & serve-reload draft/html"
   },
   "dependencies": {
     "@fontsource/dela-gothic-one": "5.1.0",
