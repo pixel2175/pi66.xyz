@@ -3,6 +3,7 @@
 
 ::: section {.hero}
 
+::: div {.potato}
 
 # {{ home.title }}
 
@@ -11,6 +12,8 @@
 
 {% for button in home.buttons %}[{{ button.title }}]({{ button.url }}){class="{{ button.class }}"} {% endfor %}
 {.links}
+
+:::
 
 ![{{ home.image.alt }}]({{ home.image.src }}){width="{{ home.image.width }}" height="{{ home.image.height }}"}
 {.panel .hero-img}
@@ -41,5 +44,13 @@
 ![]({{ home.contacts_image.src }}){width="{{ home.contacts_image.width }}" height="{{ home.contacts_image.height }}" loading="lazy"}
 
 :::
+
+## {{ home.thanks_title }}
+
+::: div tight {.thanks  .panel}
+
+{% for user in home.thanks -%}
+- [**{{ user.name }}**]({{user.url}}): {{ user.message }}
+{% endfor %}
 
 {% include "foot.md" %}

@@ -6,9 +6,13 @@
 ![{{ about.image.alt }}]({{ about.image.src }}){width="{{ about.image.width }}" height="{{ about.image.height }}"}
 {.panel .tall}
 
+::: div {.intro-text}
+
 # {{ about.title }}
 
 {{ about.intro }}
+
+:::
 
 :::
 

@@ -1,7 +1,7 @@
 import re, shutil, os
 
 FS = "node_modules/@fontsource"
-OUT = "md/static/fonts"
+OUT = "src/static/fonts"
 os.makedirs(OUT, exist_ok=True)
 
 css = []
@@ -21,5 +21,5 @@ take("dela-gothic-one", "index.css", lambda n: n.endswith("-latin-400-normal"))
 for w in ("500", "700"):
     take("zen-maru-gothic", f"{w}.css", lambda n: n.endswith(f"-latin-{w}-normal"))
 
-open("md/static/fonts.css", "w").write("\n".join(css) + "\n")
+open("src/static/fonts.css", "w").write("\n".join(css) + "\n")
 print("fonts:", len(css) - 1, "faces")

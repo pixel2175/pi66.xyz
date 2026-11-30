@@ -2,16 +2,23 @@
   "name": "pi66-site",
   "private": true,
   "scripts": {
+    "tw:watch": "npx @tailwindcss/cli -i ./src/tailwind.css -o ./src/static/css/tailwind.css --watch",
+    "tw:build": "npx @tailwindcss/cli -i ./src/tailwind.css -o ./src/static/css/tailwind.css --minify",
     "fonts": "python3 scripts/fonts.py",
-    "build": "merodi build && cd draft/html && ln -sf ../static static && cd ../..",
-    "release": "npm run fonts && merodi build --release",
-    "dev": "merodi watch & serve-reload draft/html"
+    "build": "merodi build && cd draft/html && cd ../..",
+    "release": "merodi build --release && merodi hook update_static && npm run fonts ",
+    "dev": "npm run build && mprocs -c './.mprocs.yaml'"
   },
+
   "dependencies": {
     "@fontsource/dela-gothic-one": "5.1.0",
     "@fontsource/zen-maru-gothic": "5.1.0"
   },
+
   "devDependencies": {
-    "serve-reload": "^1.0.0"
+	"@tailwindcss/cli": "^4.3.5",
+	"live-server": "^1.2.2",
+	"mprocs": "^0.9.6",
+	"tailwindcss": "^4.3.5"
   }
 }

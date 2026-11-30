@@ -30,14 +30,19 @@ return {
 	},
 
 	skills_title = "Skills",
-	skills = { "C", "Rust", "Python", "Lua", "Linux", "X11", "Docker", "Nginx" },
+	skills = { "C", "Rust",  "Python", "Go", "Lua", "Ts/Js","Linux", "Docker", "Nginx" },
 
 	contacts_title = "Contact",
 	contacts = {
-		{ name = "Discord", handle = "@pi66_" },
+		{ name = "Email", handle = "mail@pi66.xyz" },
 		{ name = "GitHub", handle = "@pixel2175", url = "https://github.com/pixel2175" },
 		{ name = "Codeberg", handle = "@pi66", url = "https://codeberg.org/pi66" },
 	},
 
 	contacts_image = { src = "static/img/coral.webp", width = "639", height = "615" },
+
+	thanks_title = "Special Thanks",
+	thanks = {
+		{ name = "qwerty", message="For being my student", url="https://www.instagram.com/_au.m7" },
+	}
 }

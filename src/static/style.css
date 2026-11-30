@@ -75,7 +75,7 @@ main { padding: 1rem 0 3rem; }
 .top nav a {
 	padding: 0.15rem 0.7rem;
 	border: 2px solid transparent;
-	border-radius: 999px;
+	border-radius: 0;
 	color: var(--fg);
 	font-weight: 700;
 	text-decoration: none;
@@ -140,22 +140,21 @@ blockquote p { margin: 0; }
 
 .panel img { display: block; width: 100%; height: auto; }
 
-/* Hero: text on the left, image on the right.
-   The two empty 1fr rows keep the text centered next to the image. */
 
 .hero {
 	display: grid;
 	grid-template-columns: 1.1fr 1fr;
-	grid-template-rows: 1fr auto auto auto 1fr;
 	column-gap: 2rem;
+	align-items: center;
 	padding: 2rem 0 0.5rem;
 }
 
+.potato { grid-column: 1; }
 .hero > * { grid-column: 1; }
-.hero > h1 { grid-row: 2; }
+.hero >  h1 { grid-row: 2; }
 .hero > .lead { grid-row: 3; }
 .hero > .links { grid-row: 4; }
-.hero > .hero-img { grid-column: 2; grid-row: 1 / -1; align-self: center; }
+.hero > .hero-img { grid-column: 2; }
 
 .hero-img { transform: rotate(2deg); box-shadow: 9px 9px 0 var(--cobalt); }
 
@@ -165,7 +164,7 @@ blockquote p { margin: 0; }
 	display: inline-block;
 	padding: 0.4rem 1.2rem;
 	border: 3px solid var(--edge);
-	border-radius: 999px;
+	border-radius: 0;
 	background: var(--coral);
 	color: #fff;
 	font-weight: 700;
@@ -227,7 +226,7 @@ blockquote p { margin: 0; }
 	margin: 0;
 	padding: 0.1rem 0.9rem;
 	border: 3px solid var(--edge);
-	border-radius: 999px;
+	border-radius: 0;
 	background: var(--card);
 	font-weight: 700;
 }
@@ -265,6 +264,14 @@ blockquote p { margin: 0; }
 .contact li strong { display: inline-block; min-width: 5.5rem; font: 0.9rem var(--display); }
 .contact img { height: 100%; object-fit: cover; border-left: 3px solid var(--edge); }
 
+/* Thanks */
+.thanks ul { margin: 0; padding: 0.6rem 1.3rem; list-style: none; display: grid; gap: 0.6rem; }
+.thanks li { margin: 0; }
+
+.thanks a { text-decoration: none; }
+.thanks a strong { font: 1.1rem/1.2 var(--display); color: var(--cobalt); }
+.thanks a:hover strong { color: var(--coral); }
+
 /* About */
 
 .intro {
@@ -301,14 +308,21 @@ main:has(.lost) .panel { max-width: 20rem; margin: 2.5rem auto 0; transform: rot
 /* Phones */
 
 @media (max-width: 640px) {
-	.hero { grid-template-columns: 1fr; grid-template-rows: none; }
-	.hero > * { grid-area: auto; }
-	.hero > .hero-img { grid-area: 1 / 1; max-width: 17rem; justify-self: center; margin-bottom: 1.8rem; }
+	html { font-size: 80% !important; }
+	p,a { font-size: 110% !important;}
+
+	.hero { display: grid; grid-template-columns: minmax(8rem, 2fr) 3fr; align-items: center; }
+	.hero > .potato { grid-column: 2; grid-row: 1; }
+	.hero > .hero-img { grid-column: 1; grid-row: 1; margin-right: 10px; }
+
 	.cards { grid-template-columns: 1fr; }
-	.intro { grid-template-columns: 1fr; grid-template-rows: none; }
-	.intro > h1, .intro > p { grid-area: auto; }
-	.intro > .tall { grid-area: auto; max-width: 12rem; margin-bottom: 2rem; }
-	.contact { grid-template-columns: 1fr 6rem; }
+	.intro { grid-template-columns: minmax(9rem, 32%) 1fr; align-items: center; }
+	.intro > .tall { grid-column: 1; grid-row: 1; align-self: center; width: 100%; max-width: none; margin: 0 10px 0 0; }
+	.intro > .intro-text { grid-column: 2; grid-row: 1; align-self: center; }
+	.intro > .intro-text > :first-child { margin-top: 0; }
+	.intro > .intro-text > :last-child { margin-bottom: 0; }
+
+	.contact { grid-template-columns: 1fr 6.9rem; }
 	.top { flex-direction: column; align-items: flex-start; }
 }
 

@@ -1,13 +1,20 @@
+merodi.enable.GFM()
+merodi.enable.HTMLAttr()
 log = merodi.log
 
 
-merodi.enable.GFM()
-merodi.enable.AutoHeadingID()
-merodi.enable.HTMLAttr()
+merodi.hook("get_port", function() 
+	print(port)
+end)
 
 for _, name in ipairs({ "site", "home", "about", "gaza", "lost" }) do
 	merodi.jinja.set(name, require("data." .. name))
 end
+
+merodi.hook("update_static", function() 
+	merodi.log.info("Copying static directory")
+	os.execute("cp -rf " .. "./src/static " .. merodi.config.tree.release_dest)
+end)
 
 if merodi.action() == "watch" then
 	log.info("Start Watching")
@@ -17,10 +24,11 @@ merodi.watch.add("src")
 merodi.watch.add("src/plugins")
 merodi.watch.add("src/plugins/data")
 merodi.watch.add("src/templates")
+merodi.watch.add("src/static")
+merodi.watch.add("src/static/img")
 
 merodi.watch.add("md")
-merodi.watch.add("md/static")
-merodi.watch.add("md/static/img")
+merodi.watch.add("md/html")
 
 merodi.hook("on_file_changed", function(mode, path)
 	if mode == "WRITE" then
