@@ -1,7 +1,7 @@
 [project]
   name = "pi66"
   version = "1.0.0"
-  description = "Pi66 - developer, Linux, retro computing."
+  description = "Pi66 - Developer. Rust, C and Linux, with a soft spot for retro computing"
 
 [tree]
   markdown = "md"
