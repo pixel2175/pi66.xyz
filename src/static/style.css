@@ -37,8 +37,6 @@ body {
 	margin: 0;
 	background-color: var(--bg);
 	/* halftone dots */
-	background-image: radial-gradient(color-mix(in srgb, var(--fg) 14%, transparent) 1.2px, transparent 1.6px);
-	background-size: 14px 14px;
 	color: var(--fg);
 	font: 500 1.05rem/1.75 var(--body);
 }
