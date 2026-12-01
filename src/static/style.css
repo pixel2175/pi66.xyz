@@ -1,8 +1,8 @@
 /* Pi66. Cobalt, sky, cream and ink: a manga-panel look. All styling lives here. */
 
 :root {
-	--cream: #ece3b4;
-	--paper: #f6f0d2;
+	--cream: #e8d5a8;
+	--paper: #f5e8c9;
 	--ink: #0d0d14;
 	--ink-light: #817e73;
 	--cobalt: #1b2fd1;
@@ -22,9 +22,9 @@
 @media (prefers-color-scheme: dark) {
 	:root {
 		--bg: #12131c;
-		--fg: #ece3b4;
-		--card: #171936;
-		--edge: #ece3b4;
+		--fg: var(--cream);
+		--card: #1c1e2e;
+		--edge: var(--cream);
 		--cobalt: #6f7dff;
 	}
 }
@@ -77,12 +77,9 @@ main { padding: 1rem 0 3rem; }
 	text-decoration: none;
 }
 
-.top nav a:hover { border-color: var(--edge); }
-
 .top nav a.on {
 	border-bottom: 2px solid;
 	border-color: var(--edge);
-	color: #fff;
 }
 
 /* Type */
@@ -227,8 +224,6 @@ blockquote p { margin: 0; }
 	font-weight: 700;
 }
 
-.tags li:nth-child(4n+1) { background: var(--sky); color: #fff; }
-.tags li:nth-child(4n+3) { background: var(--pink); color: var(--ink); }
 
 .server {
     display: grid;
