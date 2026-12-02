@@ -1,5 +1,3 @@
-{% set page_title = gaza.page_title %}
-{% include "head.md" %}
 
 # {{ gaza.title }}
 
@@ -23,4 +21,3 @@
 - [{{ link.title }}]({{ link.url }}): {{ link.desc }}
 {% endfor %}
 
-{% include "foot.md" %}

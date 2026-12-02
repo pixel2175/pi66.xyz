@@ -1,5 +1,3 @@
-{% set page_title = about.page_title %}
-{% include "head.md" %}
 
 ::: section {.intro}
 
@@ -50,4 +48,3 @@
 {{ text }}
 {% endfor %}
 
-{% include "foot.md" %}

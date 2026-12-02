@@ -42,3 +42,21 @@ merodi.hook("before_read", function()
 	local name = merodi.build.md_path.get():match("([^/]+)%.md$")
 	merodi.jinja.set("current", name .. ".html")
 end)
+
+merodi.hook("read_md", function()
+	local name = merodi.build.md_path.get():match("([^/]+)%.md$")
+	local content = merodi.build.content.get()
+
+	if name == "index" then
+		name = "home"
+	elseif name == "404" then
+		name = "lost"
+	end
+
+	merodi.build.content.set(
+		"{% set page_title = " .. name .. ".page_title %}\n"
+		.. '{% include "head.md" %}\n\n'
+		.. content
+		.. '\n\n{% include "foot.md" %}'
+	)
+end)

@@ -1,5 +1,3 @@
-{% set page_title = home.page_title %}
-{% include "head.md" %}
 
 ::: section {.hero}
 
@@ -53,4 +51,3 @@
 - [**{{ user.name }}**]({{user.url}}): {{ user.message }}
 {% endfor %}
 
-{% include "foot.md" %}
