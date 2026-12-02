@@ -8,16 +8,16 @@
     "build": "merodi build && cd draft/html && cd ../..",
     "release": "merodi build --release && merodi hook update_static && npm run fonts ",
     "dev": "npm run build && mprocs -c './.mprocs.yaml'",
-	"clean": "merodi clean && rm -rf node_modules"
+    "clean": "merodi clean && rm -rf node_modules"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "^4.3.5",
-    "live-server": "^1.2.2",
-    "mprocs": "^0.9.6",
-    "tailwindcss": "^4.3.5",
     "@fontsource/dela-gothic-one": "5.1.0",
     "@fontsource/zen-maru-gothic": "5.1.0",
-	"merodi": "^0.5.2"
+    "@tailwindcss/cli": "^4.3.5",
+    "live-server": "^1.2.2",
+    "merodi": "^0.5.2",
+    "mprocs": "^0.9.6",
+    "tailwindcss": "^4.3.5"
   },
   "overrides": {
     "braces": "^3.0.3",
