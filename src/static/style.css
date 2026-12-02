@@ -45,7 +45,7 @@ a { color: var(--cobalt); text-underline-offset: 3px; text-decoration-thickness:
 a:hover { color: var(--coral); }
 
 main, .top, .foot {
-	width: min(100% - 2rem, 46rem);
+	width: min(100% - 2rem, 60rem);
 	margin-inline: auto;
 }
 
@@ -69,6 +69,10 @@ main { padding: 1rem 0 3rem; }
 }
 
 .top nav { display: flex; flex-wrap: wrap; gap: 0.25rem 0.4rem; }
+
+.top a:hover {
+    color: var(--coral);
+}
 
 .top nav a {
 	padding: 0.15rem 0.7rem;
