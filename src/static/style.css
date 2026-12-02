@@ -303,7 +303,7 @@ main:has(.lost) .panel { max-width: 20rem; margin: 2.5rem auto 0; transform: rot
 /* Phones */
 
 @media (max-width: 640px) {
-	html { font-size: 80% !important; }
+	html { font-size: 70% !important; }
 	p,a { font-size: 110% !important;}
 
 	.hero { display: grid; grid-template-columns: minmax(8rem, 2fr) 3fr; align-items: center; }
