@@ -7,18 +7,20 @@
     "fonts": "python3 scripts/fonts.py",
     "build": "merodi build && cd draft/html && cd ../..",
     "release": "merodi build --release && merodi hook update_static && npm run fonts ",
-    "dev": "npm run build && mprocs -c './.mprocs.yaml'"
+    "dev": "npm run build && mprocs -c './.mprocs.yaml'",
+	"clean": "merodi clean && rm -rf node_modules"
   },
-
-  "dependencies": {
-    "@fontsource/dela-gothic-one": "5.1.0",
-    "@fontsource/zen-maru-gothic": "5.1.0"
-  },
-
   "devDependencies": {
-	"@tailwindcss/cli": "^4.3.5",
-	"live-server": "^1.2.2",
-	"mprocs": "^0.9.6",
-	"tailwindcss": "^4.3.5"
+    "@tailwindcss/cli": "^4.3.5",
+    "live-server": "^1.2.2",
+    "mprocs": "^0.9.6",
+    "tailwindcss": "^4.3.5",
+    "@fontsource/dela-gothic-one": "5.1.0",
+    "@fontsource/zen-maru-gothic": "5.1.0",
+	"merodi": "^0.5.2"
+  },
+  "overrides": {
+    "braces": "^3.0.3",
+    "micromatch": "^4.0.8"
   }
 }
