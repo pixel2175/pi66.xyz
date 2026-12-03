@@ -16,11 +16,11 @@ return {
 	},
 
 	work = {
-		{ name = "walrs", desc = "a Rust tool that pulls color schemes from wallpapers, like Pywal" },
-		{ name = "sta", desc = "a minimal status monitoring app in C, like slstatus" },
-		{ name = "dwl-patches", desc = "my collection of patches for dwl" },
-		{ name = "dots", desc = "my dotfiles" },
-		{ name = "merodi", desc = "a markdown-based static site generator" },
+		{ name = "walrs", desc = "a Rust tool that pulls color schemes from wallpapers, like Pywal", url="https://github.com/pixel2175/walrs"},
+		{ name = "sta", desc = "a minimal status monitoring app in C, like slstatus", url="https://github.com/pixel2175/sta"},
+		{ name = "dwl-patches", desc = "my collection of patches for dwl", url="https://codeberg.org/pi66/dwl-patches"},
+		{ name = "dots", desc = "my dotfiles", url="https://codeberg.org/pi66/dots "},
+		{ name = "merodi", desc = "a markdown-based static site generator", url="https://github.com/pixel2175/merodi"},
 	},
 
 	languages_title = "Languages",

@@ -23,7 +23,7 @@
 {{ about.work_intro }}
 
 {% for project in about.work -%}
-- **{{ project.name }}**: {{ project.desc }}
+- [**{{ project.name }}**]({{project.url}}): {{ project.desc }}
 {% endfor %}
 
 ## {{ about.setup_title }}
