@@ -32,6 +32,21 @@
 {% endfor %}
 {.tags}
 
+::: div {.js-only}
+
+## Latest commits
+
+Loading commits...
+{id="gh-latest"}
+
+[Show more](https://git.pi66.xyz/commits){.btn}
+
+:::
+
+{% head "<noscript><style>.js-only { display: none; }</style></noscript>" %}
+{% script "static/js/latest-commits.js" %}
+
+
 ## {{ home.contacts_title }}
 
 ::: div tight {.contact .panel}

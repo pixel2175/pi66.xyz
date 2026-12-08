@@ -261,10 +261,10 @@ blockquote p { margin: 0; }
 
 /* Thanks */
 .thanks ul { margin: 0; padding: 0.6rem 1.3rem; list-style: none; display: grid; gap: 0.6rem; }
-.thanks li { margin: 0; }
+.thanks li { margin: 0; font-size: 1.2rem;}
 
 .thanks a { text-decoration: none; }
-.thanks a strong { font: 1.1rem/1.2 var(--display); color: var(--cobalt); }
+.thanks a strong { font: 1rem/1.2 var(--display); color: var(--cobalt); }
 .thanks a:hover strong { color: var(--coral); }
 
 /* About */
