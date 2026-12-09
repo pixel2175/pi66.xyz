@@ -1,0 +1,31 @@
+.btn {
+	display: inline-block;
+	padding: 0.5rem 1.25rem;
+	border-radius: 6px;
+	background: var(--accent);
+	color: var(--on-accent);
+	font-weight: 700;
+	line-height: 1.4;
+	text-decoration: none;
+	transition: background-color 0.15s, color 0.15s;
+}
+
+.btn:hover {
+	background: var(--fg);
+	color: var(--bg);
+}
+
+.btn.alt {
+	padding: 0.5rem 0;
+	border-radius: 0;
+	background: none;
+	color: var(--fg);
+	text-decoration: underline;
+	text-decoration-thickness: 2px;
+	text-decoration-color: var(--accent);
+	text-underline-offset: 0.3em;
+}
+
+.btn.alt::after { content: " \\2192"; }
+
+.btn.alt:hover { background: none; color: var(--accent); }

@@ -1,0 +1,16 @@
+.hero {
+	display: grid;
+	grid-template-columns: 1.1fr 1fr;
+	column-gap: 2.5rem;
+	align-items: center;
+	padding: 2.5rem 0 0.5rem;
+}
+
+.potato { grid-column: 1; }
+.hero > * { grid-column: 1; }
+.hero > h1 { grid-row: 2; }
+.hero > .lead { grid-row: 3; }
+.hero > .links { grid-row: 4; }
+.hero > .hero-img { grid-column: 2; }
+
+.links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.5rem; }

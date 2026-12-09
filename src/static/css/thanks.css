@@ -1,0 +1,6 @@
+.thanks ul { margin: 0; padding: 0.6rem 1.3rem; list-style: none; display: grid; gap: 0.6rem; }
+.thanks li { margin: 0; font-size: 1.1rem; }
+
+.thanks a { text-decoration: none; }
+.thanks a strong { font: 1rem/1.2 var(--display); color: var(--accent); }
+.thanks a:hover strong { color: var(--fg); }

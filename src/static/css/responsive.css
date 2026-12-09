@@ -1,0 +1,22 @@
+@media (max-width: 640px) {
+	html { font-size: 75%; }
+
+	.hero { grid-template-columns: minmax(8rem, 2fr) 3fr; padding-top: 1.5rem; }
+	.hero > .potato { grid-column: 2; grid-row: 1; }
+	.hero > .hero-img { grid-column: 1; grid-row: 1; margin-right: 10px; }
+
+	.cards { grid-template-columns: 1fr; }
+
+	.intro { grid-template-columns: minmax(9rem, 32%) 1fr; align-items: center; }
+	.intro > .tall { grid-column: 1; grid-row: 1; align-self: center; width: 100%; max-width: none; margin: 0 10px 0 0; }
+	.intro > .intro-text { grid-column: 2; grid-row: 1; align-self: center; }
+	.intro > .intro-text > :first-child { margin-top: 0; }
+	.intro > .intro-text > :last-child { margin-bottom: 0; }
+
+	.contact { grid-template-columns: 1fr 6.9rem; }
+	.top { flex-direction: column; align-items: flex-start; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	* { transition: none !important; scroll-behavior: auto !important; }
+}

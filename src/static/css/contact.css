@@ -1,0 +1,14 @@
+.contact {
+	display: grid;
+	grid-template-columns: 1fr 9rem;
+	align-items: center;
+}
+
+.contact ul { margin: 0; padding: 1rem 1.3rem; list-style: none; font-weight: 700; }
+.contact li strong {
+	display: inline-block;
+	min-width: 5.5rem;
+	color: var(--muted);
+	font: 0.9rem var(--display);
+}
+.contact img { height: 100%; object-fit: cover; border-left: 2px solid var(--fg); }

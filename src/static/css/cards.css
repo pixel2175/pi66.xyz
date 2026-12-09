@@ -1,0 +1,27 @@
+.cards {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1.5rem 1.25rem;
+	margin-bottom: 1rem;
+	padding: 0;
+	list-style: none;
+}
+
+.cards li { display: flex; margin: 0; }
+
+.cards a {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 0.3rem;
+	padding: 0;
+	color: var(--fg);
+	font-size: 0.95rem;
+	line-height: 1.5;
+	text-decoration: none;
+}
+
+.cards strong { color: var(--accent); font: 1.2rem/1.2 var(--display); }
+
+.cards a:hover { color: var(--fg); }
+.cards a:hover strong { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }

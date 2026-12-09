@@ -1,0 +1,8 @@
+.panel {
+	margin: 0;
+	border: 2px solid var(--fg);
+	background: var(--card);
+	overflow: hidden;
+}
+
+.panel img { display: block; width: 100%; height: auto; }

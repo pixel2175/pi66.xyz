@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+	margin: 0;
+	background-color: var(--bg);
+	color: var(--fg);
+	font: 500 1.05rem/1.75 var(--body);
+	-webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--accent); color: var(--on-accent); }
+
+a {
+	color: var(--accent);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.2em;
+}
+
+a:hover { color: var(--fg); }
+
+:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: 3px;
+}
+
+main, .top, .foot {
+	width: min(100% - 2rem, 54rem);
+	margin-inline: auto;
+}
+
+main { padding: 1rem 0 3.5rem; }

@@ -1,0 +1,3 @@
+main:has(.lost) { padding-top: 3rem; text-align: center; }
+h1.lost { margin-bottom: 0; color: var(--accent); font-size: clamp(5rem, 24vw, 9rem); }
+main:has(.lost) .panel { max-width: 20rem; margin: 2.5rem auto 0; }

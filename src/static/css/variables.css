@@ -1,0 +1,22 @@
+:root {
+	--bg: #e9dfc9;
+	--card: #f2ead8;
+	--fg: #211c16;
+	--muted: #6a604f;
+	--accent: #a63f23;
+	--on-accent: #f6efe0;
+	--rule: color-mix(in srgb, var(--fg) 25%, transparent);
+	--display: "Dela Gothic One", "Zen Maru Gothic", sans-serif;
+	--body: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Yu Gothic", system-ui, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--bg: #13141d;
+		--card: #1c1e2b;
+		--fg: #efe4c3;
+		--muted: #a39e8c;
+		--accent: #ff7b6e;
+		--on-accent: #13141d;
+	}
+}

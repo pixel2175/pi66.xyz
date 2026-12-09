@@ -1,0 +1,14 @@
+.intro {
+	display: grid;
+	grid-template-columns: 13rem 1fr;
+	grid-template-rows: 1fr auto auto;
+	column-gap: 2.5rem;
+	padding-top: 2rem;
+}
+
+.intro > h1 { grid-area: 2 / 2; }
+.intro > p { grid-area: 3 / 2; }
+.intro > .tall { grid-area: 1 / 1 / -1 / 2; align-self: end; }
+
+.wide { margin-top: 2.5rem; }
+.wide img { max-height: 22rem; object-fit: cover; object-position: 50% 35%; }

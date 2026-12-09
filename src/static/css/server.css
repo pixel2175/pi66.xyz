@@ -1,0 +1,15 @@
+.server {
+	display: grid;
+	grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+	gap: 1.5rem;
+}
+
+.server .panel {
+	display: flex;
+	min-width: 0;
+	max-width: 150px;
+	margin-top: 0;
+	aspect-ratio: 1;
+}
+
+.server .panel img { height: 100%; object-fit: cover; }
