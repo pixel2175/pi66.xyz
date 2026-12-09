@@ -26,6 +26,6 @@
 	text-underline-offset: 0.3em;
 }
 
-.btn.alt::after { content: " \\2192"; }
+.btn.alt::after { content: " \2192"; }
 
 .btn.alt:hover { background: none; color: var(--accent); }
