@@ -43,6 +43,6 @@ return {
 
 	thanks_title = "Special Thanks",
 	thanks = {
-		{ name = "qwerty", message="For being my student", url="https://www.instagram.com/_au.m7" },
+		{ name = "qwerty", message="For being my femboy", url="https://www.instagram.com/_au.m7" },
 	}
 }
