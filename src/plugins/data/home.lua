@@ -1,7 +1,7 @@
 return {
 	page_title = "Pi66",
 	title = "Pi66",
-	lead = "Developer. Rust, C and Linux, with a soft spot for retro computing.",
+	lead = "Developer. Go, C and Linux, with a soft spot for retro computing.",
 
 	buttons = {
 		{ title = "About me", url = "about.html", class = "btn" },
