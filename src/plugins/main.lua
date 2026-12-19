@@ -36,6 +36,11 @@ end)
 merodi.watch.http(config.http.host, config.http.port)
 merodi.watch.add_recursive("md")
 merodi.watch.add_recursive("src")
+if merodi.build_mode() == "draft" then
+	merodi.watch.http_mount("draft/html", "/")
+	merodi.watch.http_mount("draft/static", "/static")
+end
+
 merodi.hook("on_start_watching", function ()
 	local url = "http://" .. config.http.host .. ":" .. config.http.port
 	merodi.log.info("Start watching on: " .. url)
