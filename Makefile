@@ -1,12 +1,19 @@
-.PHONY: all pull update
+.PHONY: all build watch release install clean
 
-all: update
+all: release
 
-pull:
-	@printf "\033[1;34m==>\033[0m Pulling...\n"
-	@git pull --rebase
+build:
+	@npm run build
 
+watch: build
+	@npm run dev
 
-update: pull
-	@printf "\033[1;34m==>\033[0m Building...\n"
+release:
 	@npm run release
+
+install: release
+	@rm -rf public && mv public-draft public
+
+clean:
+	@merodi clean
+	@merodi clean --release

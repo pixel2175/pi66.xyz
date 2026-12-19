@@ -1,6 +1,6 @@
 [project]
   name = "pi66"
-  version = "1.0.0"
+  version = "2.0.0"
   description = "Pi66 - Developer. Rust, C and Linux, with a soft spot for retro computing"
 
 [tree]
@@ -8,4 +8,4 @@
   templates = "src/templates"
   plugins = "src/plugins"
   draft_dest = "draft"
-  release_dest = "public"
+  release_dest = "public-draft"

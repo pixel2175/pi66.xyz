@@ -1,4 +1,5 @@
 node_modules
 draft
 public
-src/static/css/tailwind.css
+public-draft
+src/tailwind.css

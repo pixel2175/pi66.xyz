@@ -1,0 +1,171 @@
+{
+  "source": "Ado.ani",
+  "title": null,
+  "author": null,
+  "header": {
+    "frame_count": 8,
+    "step_count": 8,
+    "width": 0,
+    "height": 0,
+    "bit_count": 0,
+    "plane_count": 0,
+    "display_rate_jiffies": 6,
+    "flags": 1,
+    "contains_icons": true,
+    "has_sequence": false
+  },
+  "frames": [
+    {
+      "index": 0,
+      "format": "cur",
+      "images": [
+        {
+          "width": 32,
+          "height": 32,
+          "bit_count": 8,
+          "hotspot": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "format": "cur",
+      "images": [
+        {
+          "width": 32,
+          "height": 32,
+          "bit_count": 8,
+          "hotspot": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "format": "cur",
+      "images": [
+        {
+          "width": 32,
+          "height": 32,
+          "bit_count": 8,
+          "hotspot": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "format": "cur",
+      "images": [
+        {
+          "width": 32,
+          "height": 32,
+          "bit_count": 8,
+          "hotspot": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "format": "cur",
+      "images": [
+        {
+          "width": 32,
+          "height": 32,
+          "bit_count": 8,
+          "hotspot": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "format": "cur",
+      "images": [
+        {
+          "width": 32,
+          "height": 32,
+          "bit_count": 8,
+          "hotspot": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "format": "cur",
+      "images": [
+        {
+          "width": 32,
+          "height": 32,
+          "bit_count": 8,
+          "hotspot": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "format": "cur",
+      "images": [
+        {
+          "width": 32,
+          "height": 32,
+          "bit_count": 8,
+          "hotspot": [
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "sequence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "rates_jiffies": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+  ],
+  "durations_ms": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+  ],
+  "total_duration_ms": 800,
+  "warnings": []
+}

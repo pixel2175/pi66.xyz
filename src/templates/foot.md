@@ -1,5 +1,11 @@
+:::::::
 
-</main>
-<footer class="foot">
-<p>{{ site.footer }}</p>
-</footer>
+<div class="stamps">{% for n in site.stamps %}<img src="static/img/st-{{ n }}.webp" alt="" width="56" height="56" loading="lazy">{% endfor %}</div>
+
+::::::: footer
+
+Built with [Merodi](https://github.com/pixel2175/merodi) - 2026
+
+:::::::
+
+:::::::::

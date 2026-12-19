@@ -1,62 +1,52 @@
+local config = require("config")
+local pages = config.pages
+local set = merodi.jinja.set
+
 merodi.enable.GFM()
 merodi.enable.HTMLAttr()
-log = merodi.log
 
+set("site", require("site"))
 
-merodi.hook("get_port", function() 
-	print(port)
+merodi.hook("before_read", function(page)
+	local name = page.mdpath:match("([^/]+)%.md$")
+	local title = pages[name]
+
+	if not title then
+		merodi.log.die(name .. ".md is not listed in src/plugins/pages.lua")
+	end
+
+	set("page_title", title)
+	set("current", name .. ".html")
 end)
 
-for _, name in ipairs({ "site", "home", "about", "gaza", "lost" }) do
-	merodi.jinja.set(name, require("data." .. name))
-end
-
-merodi.hook("update_static", function() 
-	merodi.log.info("Copying static directory")
-	os.execute("cp -rf " .. "./src/static " .. merodi.config.tree.release_dest)
+merodi.hook("read_md", function(page)
+	page.content = table.concat({
+		'{% include "head.md" %}',
+		"",
+		page.content,
+		"",
+		'{% include "foot.md" %}',
+	}, "\n")
 end)
 
-if merodi.action() == "watch" then
-	log.info("Start Watching")
-end
+merodi.hook("before_write", function(page)
+	page.content = (page.content:gsub("<head>", '<head>\n<meta charset="utf-8">', 1))
+end)
 
-merodi.watch.add("src")
-merodi.watch.add("src/plugins")
-merodi.watch.add("src/plugins/data")
-merodi.watch.add("src/templates")
-merodi.watch.add("src/static")
-merodi.watch.add("src/static/img")
+merodi.watch.http(config.http.host, config.http.port)
+merodi.watch.add_recursive("md")
+merodi.watch.add_recursive("src")
+merodi.hook("on_start_watching", function ()
+	local url = "http://" .. config.http.host .. ":" .. config.http.port
+	merodi.log.info("Start watching on: " .. url)
 
-merodi.watch.add("md")
-merodi.watch.add("md/html")
-
-merodi.hook("on_file_changed", function(mode, path)
-	if mode == "WRITE" then
-
-		log.info("file_changed: " .. path)
-		os.execute("merodi build")
+	if os.execute('xdg-open ' .. url) ~= 0 then
+		merodi.log.warn("failed in open the website")
 	end
 end)
 
-merodi.hook("before_read", function()
-	local name = merodi.build.md_path.get():match("([^/]+)%.md$")
-	merodi.jinja.set("current", name .. ".html")
-end)
-
-merodi.hook("read_md", function()
-	local name = merodi.build.md_path.get():match("([^/]+)%.md$")
-	local content = merodi.build.content.get()
-
-	if name == "index" then
-		name = "home"
-	elseif name == "404" then
-		name = "lost"
+merodi.hook("on_file_changed", function(mode, path, server)
+	if mode:find("WRITE") and os.execute("merodi build") == 0 then
+		server.reload()
 	end
-
-	merodi.build.content.set(
-		"{% set page_title = " .. name .. ".page_title %}\n"
-		.. '{% include "head.md" %}\n\n'
-		.. content
-		.. '\n\n{% include "foot.md" %}'
-	)
 end)
