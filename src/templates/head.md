@@ -22,8 +22,15 @@
 
 ::: div tight {.flex .justify-around .items-center .mx-12}
 
+::: div tight { class="group !hidden min-[560px]:!block s l" }
+
 ![Keiko with glasses num-10](/static/img/keiko-stickers/10.webp)
-{ .s .l width="100" height="180" class="!hidden min-[560px]:!block" }
+{ class="block transition-opacity duration-300" width="100" height="180" }
+
+![Keiko with glasses num-10 shy](/static/img/keiko-stickers/10-hover.webp)
+{ class="absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:!opacity-100" width="100" height="180" }
+
+:::
 
 ![Keiko down num-1](/static/img/keiko-stickers/1.webp)
 { .s .r .py-5 width="140" height="180"}
