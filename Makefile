@@ -9,6 +9,7 @@ watch: build
 	@npm run dev
 
 release:
+	@npm run tw:build
 	@npm run release
 
 install: release

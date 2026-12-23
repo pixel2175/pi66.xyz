@@ -3,3 +3,4 @@ draft
 public
 public-draft
 src/tailwind.css
+./md/static/css/tailwind.css

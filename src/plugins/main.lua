@@ -1,6 +1,9 @@
 local config = require("config")
 local pages = config.pages
 local set = merodi.jinja.set
+_G.expose = merodi.jinja.set
+
+require("components.keiko-blushing")
 
 merodi.enable.GFM()
 merodi.enable.HTMLAttr()
@@ -33,10 +36,10 @@ merodi.hook("before_write", function(page)
 	page.content = (page.content:gsub("<head>", '<head>\n<meta charset="utf-8">', 1))
 end)
 
-merodi.watch.http(config.http.host, config.http.port)
-merodi.watch.add_recursive("md")
-merodi.watch.add_recursive("src")
-if merodi.build_mode() == "draft" then
+if merodi.action() == "watch" then
+	merodi.watch.http(config.http.host, config.http.port)
+	merodi.watch.add_recursive("md")
+	merodi.watch.add_recursive("src")
 	merodi.watch.http_mount("draft/html", "/")
 	merodi.watch.http_mount("draft/static", "/static")
 end

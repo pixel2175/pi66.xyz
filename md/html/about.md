@@ -3,8 +3,7 @@
 ## About
 
 
-![Keiko slumped on a folding chair](/static/img/keiko-stickers/10.webp)
-{.pic width="100" }
+{{ keiko_hover() }}
 
 I'm Pixel, based in Blida, Algeria, studying IT and databases. I spend most of my time with Linux, coding in Go, C and other languages, and working on my own projects. I also run and maintain my own server and infrastructure. Most of what I know came from messing around, breaking things and figuring them out myself.
 

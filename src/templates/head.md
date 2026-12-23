@@ -24,11 +24,7 @@
 
 ::: div tight { class="group !hidden min-[560px]:!block s l" }
 
-![Keiko with glasses num-10](/static/img/keiko-stickers/10.webp)
-{ class="block transition-opacity duration-300" width="100" height="180" }
-
-![Keiko with glasses num-10 shy](/static/img/keiko-stickers/10-hover.webp)
-{ class="absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:!opacity-100" width="100" height="180" }
+{{ keiko_hover() }}
 
 :::
 
