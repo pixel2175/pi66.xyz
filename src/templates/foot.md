@@ -10,7 +10,7 @@ Built with [Merodi](https://github.com/pixel2175/merodi) - 2026
 
 :::::::::
 
-:::::::::::: div {.side}
+:::::::::::: div { class="side flex-1 lg:!static lg:!mx-0 lg:!w-64 lg:!shrink-0" }
 
 {% include "right-side.md" %}
 

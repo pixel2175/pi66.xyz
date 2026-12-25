@@ -14,15 +14,15 @@
 <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 
 
-::::::::::::: div {.parent}
+::::::::::::: div { class="parent lg:flex! lg:!flex-row lg:!justify-center lg:!items-stretch lg:!gap-0" }
 
-:::::::::::: div {.side}
+:::::::::::: div { class=" side flex-1" }
 
 {% include "left-side.md" %}
 
 ::::::::::::
 
-::::::::: div tight {id="box"}
+::::::::: div tight {id="box" class="lg:!mx-0 lg:!min-w-0 z-999"}
 
 <button class="absolute min-[560px]:!hidden" id="theme" type="button" title="Switch theme (T)" aria-label="Switch theme"><svg class="moon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M21 14.5A9 9 0 0 1 9.5 3a9 9 0 1 0 11.5 11.5z"/></svg><svg class="sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></button>
 
