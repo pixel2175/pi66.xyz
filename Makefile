@@ -10,10 +10,11 @@ watch: build
 
 release:
 	@npm run tw:build
+	@rm -rf public-draft
 	@npm run release
 
 install: release
-	@rm -rf public && mv public-draft public
+	@rm -rf public && cp -r public-draft public
 
 clean:
 	@merodi clean
