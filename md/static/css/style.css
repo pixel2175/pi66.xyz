@@ -281,3 +281,47 @@ footer p { margin: 0; }
 
 #box.enter { position: relative; }
 .enter #theme { position: absolute; top: .85rem; right: .85rem; }
+
+.parent { display: flex; flex-direction: column; align-items: center; }
+#box { width: 100%; margin: 0; }
+.side { display: none; min-width: 0; overflow-wrap: anywhere; }
+
+@media (min-width: 1100px) {
+	.parent { display: grid; grid-template-columns: minmax(12rem, 1fr) 48.5rem minmax(12rem, 1fr); column-gap: 1rem; align-items: start; }
+	.side { display: block; position: sticky; top: 1.7rem; }
+}
+
+.ado { perspective: 50rem; }
+.ado p { position: relative; width: fit-content; max-width: 100%; margin: 0 auto; padding: 0 .8rem 1rem; transform-style: preserve-3d; }
+
+.ado img {
+	position: relative;
+	z-index: 1;
+	margin-top: 5rem;
+	max-height: min(39rem, 100vh);
+	filter: drop-shadow(.4rem .2rem 0 var(--hair)) drop-shadow(.4rem .2rem 0 var(--pink)) drop-shadow(0 1rem .8rem #0006);
+	animation: ado-3d 5s ease-in-out infinite alternate;
+}
+
+.ado p::after {
+	content: "";
+	position: absolute;
+	bottom: -1rem;
+	left: 8%;
+	width: 60%;
+	aspect-ratio: 1;
+	margin-bottom: -22%;
+	border: .3rem double var(--hair);
+	border-radius: 50%;
+	background: radial-gradient(var(--soft), transparent 70%);
+	transform: rotateX(76deg);
+}
+
+.ado:hover img { animation-play-state: paused; }
+
+@keyframes ado-3d {
+	from { transform: rotateY(-22deg) translateY(0); }
+	to { transform: rotateY(22deg) translateY(-.6rem); }
+}
+
+@media (prefers-reduced-motion: reduce) { .ado img { animation: none; } }
