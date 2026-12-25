@@ -319,6 +319,8 @@ footer p { margin: 0; }
 
 .ado:hover img { animation-play-state: paused; }
 
+@keyframes slide { to { transform: translateX(-50%); } }
+
 @keyframes ado-3d {
 	from { transform: rotateY(-22deg) translateY(0); }
 	to { transform: rotateY(22deg) translateY(-.6rem); }

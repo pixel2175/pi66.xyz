@@ -1,6 +1,15 @@
 :::::::
 
-<div class="stamps">{% for n in site.stamps %}<img src="static/img/st-{{ n }}.webp" alt="" width="56" height="56" loading="lazy">{% endfor %}</div>
+::: div { class="stamps !block overflow-hidden [&_p]:!m-0 [&_p]:flex [&_p]:w-max [&_p]:[animation:slide_10s_linear_infinite] [&_p:hover]:[animation-play-state:paused]" }
+
+{% for n in site.stamps -%}
+![stamp](/static/img/st-{{ n }}.webp){ class="mr-2 shrink-0" width="56" height="56" }
+{% endfor -%}
+{% for n in site.stamps -%}
+![stamp](/static/img/st-{{ n }}.webp){ class="mr-2 shrink-0" width="56" height="56" }
+{% endfor %}
+
+:::
 
 ::::::: footer
 
