@@ -9,3 +9,11 @@ Built with [Merodi](https://github.com/pixel2175/merodi) - 2026
 :::::::
 
 :::::::::
+
+:::::::::::: div {.side}
+
+{% include "right-side.md" %}
+
+::::::::::::
+
+:::::::::::::
