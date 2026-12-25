@@ -2,7 +2,7 @@
 
 ## Welcome
 
-::: div {id="keiko" class="keiko" title="Click her"}
+::: div {id="keiko" class="keiko" }
 
 <span class="group relative inline-block">
 
@@ -20,16 +20,30 @@ i like computers, linux, coding and listening to ado. i spend most of my time me
 [see more](/about.html)
 ::::
 
-:::: section {.sec}
+::::: section {.sec}
 
 ## Projects
+
+:::: div { class="flex items-center justify-between gap-4" }
+
+::: div { class="flex-1 min-w-0" }
 
 - [**Merodi**](https://github.com/pixel2175/merodi): a markdown-based static site generator. it builds this site.
 - [**Walrs**](https://github.com/pixel2175/walrs): colorscheme generator from your wallpaper.
 - [**Lumen**](https://github.com/pixel2175/lumen): Universal brightness controller.
 - [**Sta**](https://github.com/pixel2175/sta): minimal and simple status monitoring app.
 
+:::
+
+::: div { class="ha-chan !static !float-none !m-0 w-32 shrink-0 [&_p]:!m-0" }
+
+![Ha-chan](/static/img/ha-chan.webp){ class="block !w-full !h-auto" }
+
+:::
+
 ::::
+
+:::::
 
 :::: section {.sec}
 
